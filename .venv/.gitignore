@@ -1,0 +1,19 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Passwords and environment variables
+.env
+.env.*
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Large datasets
+Notebook/*.csv
+
+# System files
+.DS_Store
